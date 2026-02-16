@@ -1,0 +1,21 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+.DS_Store
+
+# Build output
+dist
+
+# Temp render frames
+.temp_frames/
+
+# Output videos
+output.mp4
+
+# Environment
+.env
+.env.local
